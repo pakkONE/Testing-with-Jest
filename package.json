@@ -52,7 +52,7 @@
     "cache-base": "^1.0.1",
     "camelcase": "^5.3.1",
     "caniuse-lite": "^1.0.30001342",
-    "brace-expansion": "^1.1.11",
+    "brace-expansion": "^5.0.8",
     "capture-exit": "^2.0.0",
     "char-regex": "^1.0.2",
     "ci-info": "^2.0.0",
